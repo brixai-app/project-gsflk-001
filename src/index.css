@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #F7FAFF;
+  --color-bg-rgb: 247, 250, 255;
+  --color-surface: #FFFFFF;
+  --color-surface-rgb: 255, 255, 255;
+  --color-surface-hover: #F2F6FF;
+  --color-surface-hover-rgb: 242, 246, 255;
+  --color-border: #D6E0F0;
+  --color-border-rgb: 214, 224, 240;
+  --color-text-primary: #0B1B3A;
+  --color-text-primary-rgb: 11, 27, 58;
+  --color-text-muted: #4B5563;
+  --color-text-muted-rgb: 75, 85, 99;
+  --color-accent: #1E3A8A;
+  --color-accent-rgb: 30, 58, 138;
+  --color-accent-hover: #1B3379;
+  --color-accent-hover-rgb: 27, 51, 121;
+  --color-accent-text: #ffffff;
+  --radius-theme: 14px;
+  --font-heading: 'Lora', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(var(--color-accent-rgb), 0.12), transparent 70%),
+      linear-gradient(to right, rgba(var(--color-border-rgb), 0.25) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(var(--color-border-rgb), 0.25) 1px, transparent 1px);
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+    background-attachment: fixed;
+    color: var(--color-text-primary);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
